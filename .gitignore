@@ -1,0 +1,19 @@
+.next/
+node_modules/
+out/
+coverage/
+*.tsbuildinfo
+
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Unpacked upstream generator output; public/solutions.tgr is the compact artifact.
+data/generator.txt
